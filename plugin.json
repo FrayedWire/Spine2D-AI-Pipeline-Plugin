@@ -1,0 +1,11 @@
+{
+  "name": "spine2d-ai-pipeline-plugin",
+  "displayName": "Spine2D AI Pipeline Plugin",
+  "version": "1.0.0",
+  "description": "PSD layer extraction (psd-importer / psd-folder-exporter) and Spine 2D skeletal rigging & animation pipeline.",
+  "suggestedPrompts": [
+    "Extract layers from this character .psd file for 2D rigging",
+    "Rig and animate this character with idle and walk cycles in Spine",
+    "Generate a Spine JSON, atlas, and interactive HTML5 Web Player preview"
+  ]
+}

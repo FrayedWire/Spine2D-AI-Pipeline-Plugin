@@ -1,0 +1,5 @@
+{
+  "name": "spine2d-ai-pipeline-plugin",
+  "version": "1.0.0",
+  "description": "PSD layer extraction (psd-importer / psd-folder-exporter) and Spine 2D skeletal rigging & animation pipeline."
+}

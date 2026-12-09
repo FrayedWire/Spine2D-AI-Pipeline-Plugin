@@ -2,6 +2,11 @@
   "name": "spine2d-ai-pipeline-plugin",
   "version": "1.0.0",
   "description": "Interactive cross-platform installer and updater for the Spine2D AI Pipeline Plugin (spine-animation + psd-folder-exporter).",
+  "homepage": "https://github.com/FrayedWire/Spine2D-AI-Pipeline-Plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FrayedWire/Spine2D-AI-Pipeline-Plugin.git"
+  },
   "type": "module",
   "bin": {
     "spine2d-ai-pipeline-plugin": "./bin/cli.js",

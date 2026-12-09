@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-REPO_SPEC="github:Debadri-Redapple/Spine2D-AI-Pipeline-Plugin"
+REPO_SPEC="github:FrayedWire/Spine2D-AI-Pipeline-Plugin"
 
 if ! command -v node >/dev/null 2>&1; then
   echo "Node.js (>= 20) is required to run the Spine2D AI Pipeline installer."

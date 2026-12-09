@@ -6,7 +6,7 @@
 #>
 
 $ErrorActionPreference = 'Stop'
-$RepoSpec = 'github:Debadri-Redapple/Spine2D-AI-Pipeline-Plugin'
+$RepoSpec = 'github:FrayedWire/Spine2D-AI-Pipeline-Plugin'
 
 function Test-Cmd($Name) {
   return $null -ne (Get-Command $Name -ErrorAction SilentlyContinue)

@@ -13,10 +13,10 @@ Team members with GitHub access (via SSH key, Git Credential Manager, or `gh aut
 
 ```bash
 # HTTPS (uses Git Credential Manager / gh auth)
-npx --yes github:Debadri-Redapple/Spine2D-AI-Pipeline-Plugin
+npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin
 
 # Or via SSH
-npx --yes git+ssh://git@github.com/Debadri-Redapple/Spine2D-AI-Pipeline-Plugin.git
+npx --yes git+ssh://git@github.com/FrayedWire/Spine2D-AI-Pipeline-Plugin.git
 ```
 
 ### Once the Repository is Public
@@ -24,17 +24,17 @@ Anyone can run either the `npx` command above **or** the OS one-liner (which als
 
 ```powershell
 # Windows (PowerShell)
-irm https://raw.githubusercontent.com/Debadri-Redapple/Spine2D-AI-Pipeline-Plugin/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/FrayedWire/Spine2D-AI-Pipeline-Plugin/main/install.ps1 | iex
 ```
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/Debadri-Redapple/Spine2D-AI-Pipeline-Plugin/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/FrayedWire/Spine2D-AI-Pipeline-Plugin/main/install.sh | bash
 ```
 
 ### Local Clone (Alternative)
 ```bash
-git clone https://github.com/Debadri-Redapple/Spine2D-AI-Pipeline-Plugin.git
+git clone https://github.com/FrayedWire/Spine2D-AI-Pipeline-Plugin.git
 cd Spine2D-AI-Pipeline-Plugin
 ./install.ps1   # Windows (or ./install.sh on macOS/Linux)
 ```
@@ -55,13 +55,13 @@ The CLI detects your OS (`Windows`, `macOS`, or `Linux`), Python, and Git setup,
 
 ```bash
 # Pull/fetch latest bundle and refresh all installed targets
-npx --yes github:Debadri-Redapple/Spine2D-AI-Pipeline-Plugin update
+npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin update
 
 # Check OS, Python packages, and installed skill/plugin paths
-npx --yes github:Debadri-Redapple/Spine2D-AI-Pipeline-Plugin doctor
+npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin doctor
 
 # Non-interactive / scripted install
-npx --yes github:Debadri-Redapple/Spine2D-AI-Pipeline-Plugin install --tools antigravity,claude-code --scope global --with-python --yes
+npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin install --tools antigravity,claude-code --scope global --with-python --yes
 ```
 
 ---

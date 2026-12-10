@@ -8,19 +8,13 @@ A lightweight, cross-platform agent skill plugin for **2D PSD layer extraction**
 
 > **Prerequisites:** Node.js `>= 20` and Python `>= 3.10`.
 
-### While the Repository is Private (Development Phase)
-Team members with GitHub access (via SSH key, Git Credential Manager, or `gh auth login`) can run a single command:
+Run the interactive installer directly with `npx`:
 
 ```bash
-# HTTPS (uses Git Credential Manager / gh auth)
 npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin
-
-# Or via SSH
-npx --yes git+ssh://git@github.com/FrayedWire/Spine2D-AI-Pipeline-Plugin.git
 ```
 
-### Once the Repository is Public
-Anyone can run either the `npx` command above **or** the OS one-liner (which also guides you to install Node.js if missing):
+Or use the OS one-liner (which also guides you to install Node.js if missing):
 
 ```powershell
 # Windows (PowerShell)
@@ -70,8 +64,10 @@ npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin install --tools antigravi
 
 | Skill | Triggers / Purpose |
 | :--- | :--- |
-| `psd-folder-exporter` | Unpacks visible layers from `.psd` files into nested PNG folders + `reference.png` (triggers on `psd-importer`, `psd-folder-exporter`, or PSD extraction requests). |
+| `psd-folder-exporter` | Unpacks all layers (visible & hidden variants) from `.psd` files into nested PNG folders + `reference.png` (triggers on `psd-importer`, `psd-folder-exporter`, or PSD extraction requests). |
 | `spine-animation` | Lean bundle of [GenielabsOpenSource/spine-animation-ai](https://github.com/GenielabsOpenSource/spine-animation-ai) (`SKILL.md`, `scripts/`, `references/` — no heavy demo media). |
+
+See **[docs/SAMPLE_PROMPTS.md](docs/SAMPLE_PROMPTS.md)** for ready-to-use prompt templates (PSD-to-Spine animation from text descriptions or reference videos).
 
 ---
 

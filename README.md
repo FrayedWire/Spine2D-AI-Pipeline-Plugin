@@ -6,15 +6,7 @@ A lightweight, cross-platform agent skill plugin for **2D PSD layer extraction**
 
 ## One-Command Installation
 
-> **Prerequisites:** Node.js `>= 20` and Python `>= 3.10`.
-
-Run the interactive installer directly with `npx`:
-
-```bash
-npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin
-```
-
-Or use the OS one-liner (which also guides you to install Node.js if missing):
+> **No Git required** with the OS one-liner below (automatically offers to install Node.js and Python on Windows via `winget`, or Node.js on macOS via Homebrew if missing).
 
 ```powershell
 # Windows (PowerShell)
@@ -24,6 +16,11 @@ irm https://raw.githubusercontent.com/FrayedWire/Spine2D-AI-Pipeline-Plugin/main
 ```bash
 # macOS / Linux
 curl -fsSL https://raw.githubusercontent.com/FrayedWire/Spine2D-AI-Pipeline-Plugin/main/install.sh | bash
+```
+
+### Alternative (`npx` — requires Node.js `>= 20` and Git)
+```bash
+npx --yes github:FrayedWire/Spine2D-AI-Pipeline-Plugin
 ```
 
 ### Local Clone (Alternative)

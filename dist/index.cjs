@@ -306,11 +306,11 @@ async function runInteractiveWizard(env) {
       const scopeRaw = (await rl.question(import_picocolors.default.green("   > "))).trim();
       scope = scopeRaw === "2" ? "project" : "global";
     }
-    const runningFromNpx = importMetaUrl.includes("_npx") || process.cwd().includes("_npx");
+    const isEphemeral = process.env.SPINE2D_EPHEMERAL === "1" || importMetaUrl.includes("_npx") || process.cwd().includes("_npx");
     let mode = "copy";
-    if (runningFromNpx) {
+    if (isEphemeral) {
       console.log("");
-      console.log(import_picocolors.default.dim("3. Install mode: Copy files (auto-selected for npx execution)"));
+      console.log(import_picocolors.default.dim("3. Install mode: Copy files (auto-selected for one-shot installer)"));
     } else {
       console.log("");
       console.log(import_picocolors.default.bold("3. How should files be installed?"));

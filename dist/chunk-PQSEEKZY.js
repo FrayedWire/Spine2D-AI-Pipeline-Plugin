@@ -257,11 +257,11 @@ async function runInteractiveWizard(env) {
       const scopeRaw = (await rl.question(pc.green("   > "))).trim();
       scope = scopeRaw === "2" ? "project" : "global";
     }
-    const runningFromNpx = import.meta.url.includes("_npx") || process.cwd().includes("_npx");
+    const isEphemeral = process.env.SPINE2D_EPHEMERAL === "1" || import.meta.url.includes("_npx") || process.cwd().includes("_npx");
     let mode = "copy";
-    if (runningFromNpx) {
+    if (isEphemeral) {
       console.log("");
-      console.log(pc.dim("3. Install mode: Copy files (auto-selected for npx execution)"));
+      console.log(pc.dim("3. Install mode: Copy files (auto-selected for one-shot installer)"));
     } else {
       console.log("");
       console.log(pc.bold("3. How should files be installed?"));
@@ -488,4 +488,4 @@ export {
   detectEnvironment,
   runCli
 };
-//# sourceMappingURL=chunk-4W6TK2SJ.js.map
+//# sourceMappingURL=chunk-PQSEEKZY.js.map
